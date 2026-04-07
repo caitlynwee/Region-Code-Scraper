@@ -1,0 +1,2 @@
+Country name,Country URL,Error
+Peru,https://nationsgeo.com/dialingcode/south-america/pe/,"HTTPSConnectionPool(host='nationsgeo.com', port=443): Read timed out. (read timeout=30)"
